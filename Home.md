@@ -1,1 +1,1 @@
-Welcome to the BradyAUSVision wiki!
+**_Home_** moved to [Homepage](https://github.com/BradyAUSVision/BradyAUSVision/wiki/Homepage/)
