@@ -1,2 +1,2 @@
 # World
-World is the first GitHub Pages!
+World is the first archived GitHub Pages!
