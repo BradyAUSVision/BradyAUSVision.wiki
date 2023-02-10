@@ -6,5 +6,8 @@ Introducing BradyAUSVision fanon.
 # All repos
 We have all repos.
 
+## Bot
+This is the first bot.
+
 ## World
 This is the first archived GH Pages.
