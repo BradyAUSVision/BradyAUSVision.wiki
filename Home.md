@@ -1,1 +1,1 @@
-Welcome to the [BradyAUSVision](https://github.com/BradyAUSVision/) fanon!
+Welcome to the BradyAUSVision wiki!
